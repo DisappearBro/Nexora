@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b13">
+  <meta name="description" content="Nexora is a space to explore ideas, learn new skills, create and solve problems.">
+  <title>NEXORA — Think beyond. Create beyond.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Nexora home"><span class="brand-mark">N</span><span>NEXORA<span class="brand-dot">.</span></span></a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#explore">Explore</a><a href="#about">About</a>
+    </nav>
+    <a class="top-cta" href="#workspace">Try the workspace <span>↗</span></a>
+    <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span class="pulse"></span> A NEW SPACE FOR HUMAN IDEAS</div>
+      <h1>Your next big idea<br>starts <span class="gradient-text">here.</span></h1>
+      <p class="hero-copy">Explore what’s possible. Learn what matters. Turn your curiosity into something real.</p>
+      <div class="hero-actions"><a class="button button-primary" href="#workspace">Start exploring <span>→</span></a><a class="button button-quiet" href="#explore">Discover Nexora <span>↓</span></a></div>
+      <div class="hero-orbit" aria-hidden="true"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit-core"><span>✳</span></div><i class="orbit-dot dot-a"></i><i class="orbit-dot dot-b"></i><i class="orbit-dot dot-c"></i></div>
+      <div class="hero-foot"><span>CURIOUS MINDS. BOLD POSSIBILITIES.</span><span>SCROLL TO EXPLORE ↓</span></div>
+    </section>
+
+    <section class="section" id="explore">
+      <div class="section-heading"><div><div class="eyebrow">ONE PLATFORM. MANY POSSIBILITIES.</div><h2>Make room for <span class="gradient-text">more.</span></h2></div><p>Whatever you’re imagining, there’s a place to begin.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card feature-large"><div class="feature-icon violet">✧</div><div class="feature-number">01 / DISCOVER</div><h3>Find a new perspective.</h3><p>Explore fascinating ideas, useful resources and things you didn’t know you were looking for.</p><a href="#workspace" class="text-link" data-fill="Give me something fascinating to explore">Explore ideas <span>↗</span></a><div class="card-glow"></div></article>
+        <article class="feature-card"><div class="feature-icon blue">⌘</div><div class="feature-number">02 / LEARN</div><h3>Grow a little every day.</h3><p>Break big topics into small, understandable steps.</p><a href="#workspace" class="text-link" data-fill="Teach me a useful skill in simple steps">Start learning <span>↗</span></a></article>
+        <article class="feature-card"><div class="feature-icon pink">✳</div><div class="feature-number">03 / CREATE</div><h3>Bring ideas to life.</h3><p>Shape rough thoughts into plans, stories and projects.</p><a href="#workspace" class="text-link" data-fill="Help me turn an idea into a project">Make something <span>↗</span></a></article>
+        <article class="feature-card feature-wide"><div class="feature-icon mint">◎</div><div class="feature-number">04 / SOLVE</div><h3>Turn challenges into possibilities.</h3><p>Think through a problem, find a fresh angle and decide on a practical next step.</p><a href="#workspace" class="text-link" data-fill="Help me think through a problem step by step">Find a way forward <span>↗</span></a></article>
+      </div>
+    </section>
+
+    <section class="workspace-section" id="workspace">
+      <div class="workspace-intro"><div class="eyebrow"><span class="pulse"></span> YOUR IDEA SPACE</div><h2>What’s on your <span class="gradient-text">mind?</span></h2><p>Start with a question, a challenge or a half-formed idea.</p></div>
+      <div class="workspace">
+        <div class="workspace-top"><div class="window-dots"><i></i><i></i><i></i></div><span>NEXORA / QUICK START</span><span class="online"><i></i> READY</span></div>
+        <label class="sr-only" for="idea-input">Your idea or question</label>
+        <textarea id="idea-input" rows="3" maxlength="500" placeholder="I have an idea... help me explore it."></textarea>
+        <div class="prompt-chips"><button type="button" data-prompt="Give me 3 creative project ideas I can start today.">✦ Give me ideas</button><button type="button" data-prompt="Explain a difficult topic in a simple way.">◈ Help me learn</button><button type="button" data-prompt="Help me make a simple plan for my goal.">⌁ Make a plan</button></div>
+        <div class="workspace-bottom"><span><span id="char-count">0</span>/500</span><button class="send-button" id="send-button" type="button">Explore with Nexora <span>→</span></button></div>
+        <div class="response" id="response" aria-live="polite" hidden></div>
+        <p class="demo-note">This is an early interactive demo. AI-powered answers will be added in a future version.</p>
+      </div>
+    </section>
+
+    <section class="manifesto" id="about"><div class="eyebrow">A SMALL IDEA WITH A BIG PURPOSE</div><h2>The future belongs to<br><span class="gradient-text">the curious.</span></h2><p>Nexora is being built around a simple belief: everyone should have room to think, learn, create and make progress.</p><a href="#workspace" class="button button-primary">Bring your curiosity <span>→</span></a></section>
+  </main>
+
+  <footer><a class="brand" href="#"><span class="brand-mark">N</span><span>NEXORA<span class="brand-dot">.</span></span></a><span>THINK BEYOND. CREATE BEYOND.</span><span>© <span id="year"></span> NEXORA — IN THE MAKING.</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
